@@ -8,7 +8,12 @@ INSTALL_PATHS=(
 COPY_PATHS=(
   "$HOME/storage/shared/rime"
 )
-SOURCE_PATHS=("$RIME_PATH"/oh-my-rime/* "$RIME_PATH"/rime_custom/* "$RIME_PATH"/wanxiang/*)
+SOURCE_PATHS=(
+  "$RIME_PATH"/oh-my-rime/*
+  "$RIME_PATH"/rime-japanese/japanese*.yaml
+  "$RIME_PATH"/rime_custom/*
+  "$RIME_PATH"/wanxiang/*
+)
 
 relative_path() {
   perl -MCwd=abs_path -MFile::Basename=dirname,basename -MFile::Spec -e '
