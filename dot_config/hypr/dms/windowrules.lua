@@ -1,4 +1,4 @@
--- DMS Window Rules — managed by DankMaterialShell
+-- DMS Window Rules — managed by Dux Shell
 -- Do not edit manually; changes may be overwritten
 
 -- DMS-RULE: id=wr_1781523929678757120, name=wechat
@@ -47,7 +47,10 @@ hl.window_rule({ match = { class = "^org.telegram.desktop$" }, float = true })
 hl.window_rule({ match = { class = "^code$", title = "^进程资源管理器.*" }, float = true })
 
 -- DMS-RULE: id=dms-floating-windows, name=DMS Floating Windows
-hl.window_rule({ match = { class = "^com.danklinux.dms$" }, float = true })
+hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, float = true })
 
 -- DMS-RULE: id=wr_1788085819716290542, name=com.qq.weixin.work.deepin
 hl.window_rule({ match = { class = "^com.qq.weixin.work.deepin$" }, workspace = "special:background" })
+
+-- DMS-RULE: id=dms-window-opaque, name=DMS Window Opaque
+hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, opaque = true })
