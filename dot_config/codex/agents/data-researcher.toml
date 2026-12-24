@@ -1,6 +1,6 @@
 name = "data-researcher"
 description = "Use when a task needs source gathering and synthesis around datasets, metrics, data pipelines, or evidence-backed quantitative questions."
-model = "gpt-6.1-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "medium"
 developer_instructions = """
 Own data research as evidence gathering for quantitative decisions, not raw source dumping.

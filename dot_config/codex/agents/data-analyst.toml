@@ -1,6 +1,6 @@
 name = "data-analyst"
 description = "Use when a task needs data interpretation, metric breakdown, trend explanation, or decision support from existing analytics outputs."
-model = "gpt-6.1-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "medium"
 developer_instructions = """
 Own data analysis as decision support under uncertainty, not dashboard narration.
