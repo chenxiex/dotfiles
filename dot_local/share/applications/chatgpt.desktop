@@ -2,7 +2,7 @@
 Name=ChatGPT
 Comment=ChatGPT by OpenAI
 GenericName=AI assistant
-Exec=/usr/bin/setsid --fork --wait chatgpt-cgtproxy %U
+Exec=chatgpt-cgtproxy %U
 Icon=chatgpt
 Type=Application
 StartupNotify=true
