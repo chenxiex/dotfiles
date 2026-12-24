@@ -16,7 +16,7 @@ encryption = "age"
 {{- if $container -}}
 {{- $proxy = "http://host.containers.internal:10810" -}}
 {{- else if eq .chezmoi.hostname "anlorsp-main" -}}
-{{- $proxy = "http://localhost:10808" -}}
+{{- $proxy = "" -}}
 {{- end }}
 sourceDir = {{ .chezmoi.sourceDir | quote }}
 
