@@ -1,6 +1,7 @@
 #!/bin/sh
-# Keep the same PID through systemd-run and the ChatGPT launcher.
-exec systemd-run --user --scope --expand-environment=no \
-    --slice=cgtproxy-proxy.slice --property=Delegate=yes \
-    --unit="app-org.chromium.Chromium-$$.scope" \
-    /usr/bin/chatgpt "$@"
+exec /usr/bin/setsid --fork --wait /bin/sh -c '
+    exec systemd-run --user --scope --expand-environment=no \
+        --slice=cgtproxy-proxy.slice --property=Delegate=yes \
+        --unit="app-org.chromium.Chromium-$$.scope" \
+        /usr/bin/chatgpt "$@"
+' "$0" "$@"
