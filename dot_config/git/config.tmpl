@@ -1,9 +1,16 @@
 [include]
-{{- if .gituser }}
-	path = conf.d/50-user.conf
-{{- end }}
 {{- if .accel }}
 	path = conf.d/50-accel.conf
+{{- end }}
+{{- if .gituser }}
+[user]
+	signingKey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPvpNFduKNTpSVvXq1eR7Xs/EHA+2mHup/zOP+JE7Gvj anlorsp@archlinux
+	name = Anlor
+	email = "28776935+chenxiex@users.noreply.github.com"
+[commit]
+	gpgsign = true
+[gpg]
+	format = ssh
 {{- end }}
 [init]
 	defaultBranch = main
